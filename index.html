@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+  <meta name="description" content="intro section with dropdown navigation">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <title>Frontend Mentor | Intro section with dropdown navigation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+
+  <header class="py-4 px-4 d-flex align-items-center overflow-hidden">
+    <img class="me-5" src="images/logo.svg" alt="">
+
+    <div class=" navi ">
+      <img class="menu-close img-fluid" src="images/icon-close-menu.svg" alt="">
+      <ul class="list-unstyled p-0 d-flex align-items-center gap-4">
+        <li>
+          <div class="features d-flex align-items-center gap-2">
+            Features
+            <img class="icon-arrow" src="images/icon-arrow-down.svg" alt="">
+          </div>
+          <div class="drop-menu hide">
+            <div class="todo-list d-flex  align-items-center gap-3 mb-2">
+              <img src="images/icon-todo.svg" alt="">
+              <div>Todo List</div>
+            </div>
+            <div class="todo-list d-flex  align-items-center gap-3 mb-2">
+              <img src="images/icon-calendar.svg" alt="">
+              <div>Calendar</div>
+            </div>
+            <div class="todo-list d-flex  align-items-center gap-3 mb-2">
+              <img src="images/icon-reminders.svg" alt="">
+              <div>Reminder</div>
+            </div>
+            <div class="todo-list d-flex  align-items-center gap-3">
+              <img src="images/icon-planning.svg" alt="">
+              <div>Planner</div>
+            </div>
+          </div>
+        </li>
+        <li>
+          <div class="company d-flex align-items-center gap-2">
+            Company
+            <img class="icon-arrow-two" src="images/icon-arrow-down.svg" alt="">
+          </div>
+          <div class="drop-menu-two hide">
+            <div class="his-team-blog mb-2">History</div>
+            <div class="his-team-blog mb-2">Our team</div>
+            <div class="his-team-blog">Blog</div>
+          </div>
+        </li>
+        <li>Careers</li>
+        <li>About</li>
+      </ul>
+      <div class="login-register d-flex align-items-center gap-4">
+        <div>Login</div>
+        <div>Register</div>
+      </div>
+    </div>
+    <img class="menu-bar img-fluid" src="images/icon-menu.svg" alt="">
+  </header>
+
+
+  <section class="py-5">
+    <div class="container d-flex align-items-center justify-content-between flex-wrap-reverse gap-5">
+      <div class="txt-remote">
+        <h1>Make remote work</h1>
+        <p>
+          Get your team in sync, no matter your location. Streamline processes,
+          create team rituals, and watch productivity soar.
+        </p>
+        <button>Learn more</button>
+
+        <div class="mark-companies d-flex align-items-center">
+          <img src="images/client-databiz.svg" alt="">
+          <img src="images/client-audiophile.svg" alt="">
+          <img src="images/client-meet.svg" alt="">
+          <img src="images/client-maker.svg" alt="">
+        </div>
+      </div>
+      <div class="remote-image">
+        <div class="inside-remote-image"></div>
+      </div>
+      <!-- <img class="remote-image" src="images/image-hero-desktop.png" alt=""> -->
+    </div>
+  </section>
+  <!-- 
+
+  
+  
+
+  Make remote work
+
+  Get your team in sync, no matter your location. Streamline processes, 
+  create team rituals, and watch productivity soar.
+
+  Learn more -->
+  <script src="main.js"></script>
+</body>
+
+</html>
